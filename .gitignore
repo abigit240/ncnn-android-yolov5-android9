@@ -1,0 +1,33 @@
+# Built application files
+*.apk
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Built C/C++ libraries
+*.so
+
+# Built-in dependency directories
+/build/
+/app/build/
+
+# Gradle files
+.gradle/
+gradle-app.setting
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio files
+.idea/
+*.iml
+
+# CMake files
+.cxx/
+
+# NDK files
+.externalNativeBuild/
+
+# Downloaded libraries
+app/src/main/jni/ncnn-20201218-android-vulkan/
